@@ -1,0 +1,14 @@
+<apex:page standardController="Sufferer__c"  >
+      
+    
+        <apex:pageBlock title="Appointments" >
+            
+            <apex:pageBlockTable value="{!Sufferer__c.Appointments__r}" var="apps">
+                <apex:column value="{!apps.Name}"/>
+                <apex:column value="{!apps.Appointment_Date__c}"/>
+                <apex:column value="{!apps.Sufferer__c}"/>         
+                   </apex:pageBlockTable>
+            </apex:pageBlock>
+        
+        
+    </apex:page>

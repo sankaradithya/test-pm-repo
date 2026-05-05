@@ -1,0 +1,23 @@
+<apex:page standardController="Account">
+    <apex:form >
+    <apex:pageBlock title="{!Account.Name}">
+        <apex:pageBlockSection >
+            <apex:inputField value="{!Account.Name}"/>
+            <apex:inputField value="{!Account.AccountNumber}"/>
+            <apex:inputField value="{!Account.AnnualRevenue}"/>  
+            
+            <apex:commandButton action="{!save}" value="Update"/>
+            
+        </apex:pageBlockSection>
+        
+        <apex:pageBlock >
+            <apex:pageBlockTable value="{!Account.Contacts}" var="con">
+                <apex:column value="{!con.Name}"/>
+                <apex:column value="{!con.Phone}"/>
+                <apex:column value="{!con.Email}"/>
+            </apex:pageBlockTable>
+        </apex:pageBlock>
+        
+    </apex:pageBlock>
+    </apex:form>
+</apex:page>

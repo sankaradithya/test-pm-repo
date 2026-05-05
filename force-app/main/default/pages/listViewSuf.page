@@ -1,0 +1,7 @@
+<apex:page controller="patientList">
+                    <apex:pageBlock >
+                    <apex:pageBlockTable value="{!SuffereList}" var="suf">
+                        <apex:column value="{!suf.Name}"/>
+                    </apex:pageBlockTable>
+                    </apex:pageBlock>
+                </apex:page>

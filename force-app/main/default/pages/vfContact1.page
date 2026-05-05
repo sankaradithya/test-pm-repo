@@ -1,0 +1,7 @@
+<apex:page standardController="Contact" recordSetVar="conRecords">
+    <apex:pageBlock >
+        <apex:pageBlockTable value="{!conRecords}" var="con">
+            <apex:column value="{!con.FirstName}"/>
+        </apex:pageBlockTable>
+    </apex:pageBlock>
+</apex:page>

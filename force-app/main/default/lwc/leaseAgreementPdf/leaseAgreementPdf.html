@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Lease Agreement PDF">
+
+        <template if:true={record.data}>
+            <div class="slds-p-around_medium">
+                <lightning-button 
+    label="Download PDF"
+    variant="brand"
+    onclick={generatePdf}
+    disabled={isDataNotReady}>
+</lightning-button>
+            </div>
+        </template>
+
+        <template if:true={error}>
+            <div class="slds-text-color_error slds-p-around_medium">
+                Error loading data
+            </div>
+        </template>
+
+    </lightning-card>
+</template>

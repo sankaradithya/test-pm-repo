@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>In_Person_Appointment</fullName>
+    <active>true</active>
+    <label>In-Person Appointment</label>
+    <picklistValues>
+        <picklist>Appointment_preference__c</picklist>
+        <values>
+            <fullName>Doctor to visit patient</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fixed time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General waitlist</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

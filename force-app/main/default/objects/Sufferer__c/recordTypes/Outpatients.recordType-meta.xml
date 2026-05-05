@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Outpatients</fullName>
+    <active>true</active>
+    <label>Outpatients</label>
+    <picklistValues>
+        <picklist>Admitting_Department_Ward__c</picklist>
+        <values>
+            <fullName>Burn ICU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CCU %28Coronary Care Unit%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cardiology Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cardiothoracic Surgery Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Daycare %2F Observation Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ENT %28Ear%2C Nose%2C Throat%29 Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Endocrinology Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gastroenterology Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Medicine Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Surgery Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ICU %28Intensive Care Unit%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Infectious Diseases Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MICU %28Medical ICU%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NICU %28Neonatal ICU%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nephrology Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Neurosurgery Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Orthopedics Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PICU %28Pediatric ICU%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plastic Surgery Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private %2F Deluxe Room Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pulmonology Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SICU %28Surgical ICU%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step-down Unit %28Intermediate care%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Urology Ward</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VIP Ward</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Appointment_preference__c</picklist>
+        <values>
+            <fullName>Doctor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Specialist</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Gender_Identity__c</picklist>
+        <values>
+            <fullName>Female</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Male</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Payment_method__c</picklist>
+        <values>
+            <fullName>Cash</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Card</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Debit Card</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UPI</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Room_Preference__c</picklist>
+        <values>
+            <fullName>Deluxe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Visit_type__c</picklist>
+        <values>
+            <fullName>Already Visited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>First Visit</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

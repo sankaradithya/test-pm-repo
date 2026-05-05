@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Admitting_Department_Ward__c</fullName>
+    <label>Admitting Department/Ward</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>General Medicine Ward</fullName>
+                <default>false</default>
+                <label>General Medicine Ward</label>
+            </value>
+            <value>
+                <fullName>Cardiology Ward</fullName>
+                <default>false</default>
+                <label>Cardiology Ward</label>
+            </value>
+            <value>
+                <fullName>Pulmonology Ward</fullName>
+                <default>false</default>
+                <label>Pulmonology Ward</label>
+            </value>
+            <value>
+                <fullName>Endocrinology Ward</fullName>
+                <default>false</default>
+                <label>Endocrinology Ward</label>
+            </value>
+            <value>
+                <fullName>Nephrology Ward</fullName>
+                <default>false</default>
+                <label>Nephrology Ward</label>
+            </value>
+            <value>
+                <fullName>Gastroenterology Ward</fullName>
+                <default>false</default>
+                <label>Gastroenterology Ward</label>
+            </value>
+            <value>
+                <fullName>Infectious Diseases Ward</fullName>
+                <default>false</default>
+                <label>Infectious Diseases Ward</label>
+            </value>
+            <value>
+                <fullName>General Surgery Ward</fullName>
+                <default>false</default>
+                <label>General Surgery Ward</label>
+            </value>
+            <value>
+                <fullName>Orthopedics Ward</fullName>
+                <default>false</default>
+                <label>Orthopedics Ward</label>
+            </value>
+            <value>
+                <fullName>Urology Ward</fullName>
+                <default>false</default>
+                <label>Urology Ward</label>
+            </value>
+            <value>
+                <fullName>Neurosurgery Ward</fullName>
+                <default>false</default>
+                <label>Neurosurgery Ward</label>
+            </value>
+            <value>
+                <fullName>Cardiothoracic Surgery Ward</fullName>
+                <default>false</default>
+                <label>Cardiothoracic Surgery Ward</label>
+            </value>
+            <value>
+                <fullName>Plastic Surgery Ward</fullName>
+                <default>false</default>
+                <label>Plastic Surgery Ward</label>
+            </value>
+            <value>
+                <fullName>ENT (Ear, Nose, Throat) Ward</fullName>
+                <default>false</default>
+                <label>ENT (Ear, Nose, Throat) Ward</label>
+            </value>
+            <value>
+                <fullName>ICU (Intensive Care Unit)</fullName>
+                <default>false</default>
+                <label>ICU (Intensive Care Unit)</label>
+            </value>
+            <value>
+                <fullName>CCU (Coronary Care Unit)</fullName>
+                <default>false</default>
+                <label>CCU (Coronary Care Unit)</label>
+            </value>
+            <value>
+                <fullName>MICU (Medical ICU)</fullName>
+                <default>false</default>
+                <label>MICU (Medical ICU)</label>
+            </value>
+            <value>
+                <fullName>SICU (Surgical ICU)</fullName>
+                <default>false</default>
+                <label>SICU (Surgical ICU)</label>
+            </value>
+            <value>
+                <fullName>NICU (Neonatal ICU)</fullName>
+                <default>false</default>
+                <label>NICU (Neonatal ICU)</label>
+            </value>
+            <value>
+                <fullName>PICU (Pediatric ICU)</fullName>
+                <default>false</default>
+                <label>PICU (Pediatric ICU)</label>
+            </value>
+            <value>
+                <fullName>Burn ICU</fullName>
+                <default>false</default>
+                <label>Burn ICU</label>
+            </value>
+            <value>
+                <fullName>Daycare / Observation Ward</fullName>
+                <default>false</default>
+                <label>Daycare / Observation Ward</label>
+            </value>
+            <value>
+                <fullName>Step-down Unit (Intermediate care)</fullName>
+                <default>false</default>
+                <label>Step-down Unit (Intermediate care)</label>
+            </value>
+            <value>
+                <fullName>Private / Deluxe Room Ward</fullName>
+                <default>false</default>
+                <label>Private / Deluxe Room Ward</label>
+            </value>
+            <value>
+                <fullName>VIP Ward</fullName>
+                <default>false</default>
+                <label>VIP Ward</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

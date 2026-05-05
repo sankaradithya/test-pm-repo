@@ -1,0 +1,58 @@
+<template>
+    <lightning-card title="Property Search">
+
+        <!-- Filters -->
+        <div class="slds-p-around_medium">
+
+            <lightning-input label="Min Price" type="number" onchange={handleMinPrice}></lightning-input>
+            <lightning-input label="Max Price" type="number" onchange={handleMaxPrice}></lightning-input>
+
+            <lightning-combobox label="Status"
+                options={statusOptions}
+                onchange={handleStatus}>
+                
+            </lightning-combobox>
+
+            <lightning-combobox label="Furnishing"
+                options={furnishingOptions}
+                onchange={handleFurnishing}>
+            </lightning-combobox>
+
+            <lightning-input label="Distance (km)" type="number" onchange={handleDistance}></lightning-input>
+
+            <lightning-button label="Search" onclick={fetchProperties}></lightning-button>
+
+        </div>
+
+        <!-- Table -->
+        <template if:true={properties}>
+            <table class="slds-table slds-table_cell-buffer">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Rent</th>
+                        <th>Status</th>
+                        <th>Furnishing</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template for:each={properties} for:item="prop">
+                        <tr key={prop.Id}>
+                            <td>{prop.Name}</td>
+                            <td>{prop.Rent__c}</td>
+                            <td>{prop.Status__c}</td>
+                            <td>{prop.Furnishing_Status__c}</td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </template>
+
+        <!-- Pagination -->
+        <div class="slds-m-around_medium">
+            <lightning-button label="Previous" onclick={previousPage}></lightning-button>
+            <lightning-button label="Next" onclick={nextPage}></lightning-button>
+        </div>
+
+    </lightning-card>
+</template>

@@ -1,0 +1,9 @@
+<apex:page standardController="Account">
+    <apex:pageBlock title="{!Account.Name}">
+        <apex:pageBlockSection >
+            <apex:outputText value="{!Account.Name}"/>
+            <apex:outputText value="{!Account.AccountNumber}"/>
+            <apex:outputText value="{!Account.AnnualRevenue}"/>          
+        </apex:pageBlockSection>
+    </apex:pageBlock>
+</apex:page>

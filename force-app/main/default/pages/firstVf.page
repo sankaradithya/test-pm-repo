@@ -1,0 +1,33 @@
+<apex:page standardController="Sufferer__c">
+    <apex:form >
+     <apex:pageblock title="{!Sufferer__c.Name}">
+    <apex:pageBlockSection title="Personal Details">
+        <apex:inputField value="{!Sufferer__c.Name}"/>
+        <apex:inputField value="{!Sufferer__c.DOB__c}"/>
+        <apex:inputField value="{!Sufferer__c.Age__c}"/>
+        <apex:inputField value="{!Sufferer__c.Gender_Identity__c}"/>
+    </apex:pageBlockSection>
+        <apex:pageBlockSection title="Health Details">
+        <apex:inputField value="{!Sufferer__c.Height__c}"/>
+        <apex:inputField value="{!Sufferer__c.Weight__c}"/> 
+        <apex:inputField value="{!Sufferer__c.BMI__c}"/>
+                
+    </apex:pageBlockSection>
+        <apex:pageBlockSection title="Contact Details">
+        <apex:inputField value="{!Sufferer__c.Email__c}"/>
+        <apex:outputField value="{!Sufferer__c.Phone__c}"/>
+    </apex:pageBlockSection>
+          <apex:commandButton action="{!save}" value="Update"/>
+         
+        <apex:pageBlock title="Appointments" >
+            
+            <apex:pageBlockTable value="{!Sufferer__c.Appointments__r}" var="apps">
+                <apex:column value="{!apps.Name}"/>
+                <apex:column value="{!apps.Appointment_Date__c}"/>
+                <apex:column value="{!apps.Sufferer__c}"/>         
+                   </apex:pageBlockTable>
+            </apex:pageBlock>
+                              
+    </apex:pageblock>
+        </apex:form>
+</apex:page>
